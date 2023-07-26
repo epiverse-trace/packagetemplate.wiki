@@ -14,11 +14,6 @@ Below is the folder structure of the packagetemplate with a short explanation of
 ├── .Rbuildignore
 ├── .github/
 │   ├── .gitignore
-│   ├── ISSUE_TEMPLATE/
-│   │   ├── bug_report.md
-│   │   └── feature_request.md
-│   ├── PULL_REQUEST_TEMPLATE/
-│   │   └── pull_request_template.md
 │   └── workflows/                      # Continuous Integration (CI) GitHub Actions workflows
 │       ├── R-CMD-check.yaml            # R CMD check CI workflow
 │       ├── pkgdown.yaml                # Automatic pkgdown (documentation website) rendering
